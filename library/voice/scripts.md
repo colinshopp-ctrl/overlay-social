@@ -155,3 +155,7 @@ No new voiced Reels this week (01-aspects, 02-composite-moon and 03-houses from 
 ## Week of 2026-12-07
 
 08-saturn (library, voiced ahead; script above). No new voiced Reels.
+
+## Week of 2026-12-14
+
+09-composite-venus and 10-seventh-house (library, voiced ahead; scripts above). No new voiced Reels.
