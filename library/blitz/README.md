@@ -1,6 +1,6 @@
 # Pre-launch video blitz
 
-Voiced astrology videos for December 14 to 24, approved by Colin on 2026-11-19. Captions follow the final scripts; the voice speaks a slightly more conversational version (`spoken-lines.json`; part 1's are in the app repo's `web/src/components/reel/lessons.ts`).
+Voiced astrology videos for December 14 to 24, approved by Colin on 2026-11-19, and the countdown clips and cut-downs for December 26 to 30 (below). Captions follow the final scripts; the voice speaks a slightly more conversational version (`spoken-lines.json`; part 1's are in the app repo's `web/src/components/reel/lessons.ts`).
 
 | File | Series | Part | Date (Central) |
 | --- | --- | --- | --- |
@@ -18,4 +18,21 @@ Voiced astrology videos for December 14 to 24, approved by Colin on 2026-11-19. 
 
 One a day from December 14 to 24, on Instagram, Facebook, TikTok and YouTube Shorts, with their own voice (no added sound).
 
-The guide series (How Overlay works) is in `library/guide`. The countdown clips and the cut-downs are still to come.
+The guide series (How Overlay works) is in `library/guide`.
+
+## Countdown clips and cut-downs (December 26 to 30)
+
+Made 2026-12-13 for the last week before launch. All eight are captions only (15 to 19 seconds, silent), so each needs a sound picked in Metricool. Dates are suggestions (Central); the weekly run books them and moves any that clash. The countdown for December 25 (`15-one-week.mp4`) and December 31 (`18-tomorrow.mp4`) are in `library/2026-12`.
+
+| File | What it is | Date (Central) | Suggested caption |
+| --- | --- | --- | --- |
+| countdown-6-days.mp4 | Countdown: 6 days to go | Sat Dec 26 | 6 days until Overlay opens on January 1. Join the waitlist now for 2 reading credits, and one more for each person who joins through your link (up to 5). Link in bio. |
+| countdown-5-days.mp4 | Countdown: 5 days to go | Sun Dec 27 | 5 days until Overlay opens. Your chart, your partner's, and the one you make together. Join the waitlist, link in bio. |
+| cut-pairing.mp4 | Cut-down of guide part 3, How pairing works | Sun Dec 27 | How do you add your partner? Send an invitation, they accept, and one plan covers you both. Overlay opens January 1: join the waitlist, link in bio. |
+| countdown-4-days.mp4 | Countdown: 4 days to go | Mon Dec 28 | 4 days until Overlay opens on January 1. Join the waitlist, link in bio. |
+| cut-partner-rituals.mp4 | Cut-down of guide part 9, Partner rituals | Mon Dec 28 | Partner rituals: small things to do together, chosen from your two charts. Pick one and invite your partner. Part of Pro. Overlay opens January 1: join the waitlist, link in bio. |
+| countdown-3-days.mp4 | Countdown: 3 days to go | Tue Dec 29 | 3 days until Overlay opens. Join the waitlist now and 2 reading credits are waiting on January 1. Link in bio. |
+| countdown-2-days.mp4 | Countdown: 2 days to go | Wed Dec 30 | 2 days until Overlay opens on January 1. Join the waitlist, link in bio. |
+| cut-charts-together.mp4 | Cut-down of guide part 4, The charts you make together | Wed Dec 30 | Two people make three more charts: the composite, the Davison and synastry. Each has its own tab in Together. Overlay opens January 1: join the waitlist, link in bio. |
+
+The countdown clips are the app repo's `/reel/countdown?days=N`. The cut-downs are cut from the finished guide videos (the hook, three or four captions and the end card), so they carry the guide's "Part N of 12" label and its end card, "Opens January 1 · In the App Store and Google Play". If the iPhone app isn't approved by January 1, hold the cut-downs and any guide parts still to go out, or re-cut their end card.

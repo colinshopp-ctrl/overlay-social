@@ -1,6 +1,6 @@
 # December–January videos
 
-Thirty vertical videos (1080×1920). Seventeen are voiced (marked 🎙 below; 20 to 39 seconds, the words on screen timed to the voice; scripts in `../voice/scripts.md`). The other thirteen are 15 seconds, captions only.
+Thirty vertical videos (1080×1920). Seventeen are voiced (marked 🎙 below; 20 to 39 seconds, the words on screen timed to the voice; scripts in `../voice/scripts.md`). The other thirteen are 15 seconds, captions only. `19-open-web-android.mp4` is a spare cut of number 19, not a thirty-first video. The countdown clips for December 26 to 30 are in `../blitz`.
 
 Each week, use the videos whose date falls in that week. Add a sound only to the captions-only videos: voiced ones go out with their own audio. Dates are suggestions (Central); keep them near the sky events they belong to. Videos dated January 1 or later end on "Get started free"; earlier ones on "Join the waitlist".
 
@@ -17,7 +17,7 @@ Each week, use the videos whose date falls in that week. Add a sound only to the
 | 9 | Mon Dec 14 | 09-composite-venus.mp4 🎙 | Composite Venus, sign by sign | How does love show between you? Look at Venus in your composite chart. Free at overlayastro.com/composite |
 | 10 | Wed Dec 16 | 10-seventh-house.mp4 🎙 | Learn: the 7th house | The house of partners: who you're drawn to, and how you meet them. |
 | 11 | Fri Dec 18 | 11-two-weeks.mp4 | Countdown: 2 weeks to go | Two weeks until Overlay opens on January 1. Join the waitlist, link in bio. |
-| 12 | Sun Dec 20 | 12-three-charts.mp4 🎙 | Learn: composite, synastry, Davison | Three charts for two people, each answering a different question. All three free at overlayastro.com/composite |
+| 12 | Sat Dec 26 (moved from Sun Dec 20; booked 2026-12-13 for 12:00pm) | 12-three-charts.mp4 🎙 | Learn: composite, synastry, Davison | Three charts for two people, each answering a different question. All three free at overlayastro.com/composite |
 | 13 | Mon Dec 21 | 13-full-moon-cancer.mp4 | Full Moon in Cancer, Wed Dec 23, 7:28pm CT | Full Moon in Cancer just before the holidays: home, care and the family you come from or make. Exact times at the link in bio. |
 | 14 | Tue Dec 22 | 14-retrograde.mp4 🎙 | Learn: what retrograde means | Why planets seem to go backward, and what astrologers read in it. Mars turns retrograde on January 10. |
 | 15 | Fri Dec 25 | 15-one-week.mp4 | Countdown: one week | One week until Overlay opens. Join the waitlist, link in bio. |
@@ -25,6 +25,7 @@ Each week, use the videos whose date falls in that week. Add a sound only to the
 | 17 | Tue Dec 29 | 17-composite-ascendant.mp4 🎙 | Composite Ascendant, sign by sign | How do the two of you meet the world? The Ascendant of your composite chart. Free at overlayastro.com/composite |
 | 18 | Thu Dec 31 | 18-tomorrow.mp4 | Countdown: opens tomorrow | Overlay opens tomorrow at midnight Eastern. Join the waitlist tonight, and 2 reading credits are waiting in the morning. |
 | 19 | Fri Jan 1 | 19-open.mp4 | Overlay is open | Overlay is open. Your chart, your partner's, and the one you make together. Free to start, link in bio. |
+| 19 | Fri Jan 1, only if the iPhone app isn't out | 19-open-web-android.mp4 | Overlay is open, without the iPhone: "Free to start, on the web and Android." Use it in place of 19-open.mp4 if the iPhone app isn't approved by January 1; otherwise leave it | Same as 19-open.mp4 |
 | 20 | Sat Jan 2 | 20-inside-overlay.mp4 | Inside the app | Today's sky for you both, a reading of the relationship, and every month's days that matter. Start free, link in bio. |
 | 21 | Sun Jan 3 | 21-whats-free.mp4 🎙 | What's free | What's free on Overlay: your chart, your partner's and the composite, read; the calendars; a reading on notable days. |
 | 22 | Mon Jan 4 | 22-how-readings.mp4 🎙 | How readings are written | How your readings are written: exact charts first, then a reading written by AI from those positions, following our own guidelines and checked against the calculations. |
