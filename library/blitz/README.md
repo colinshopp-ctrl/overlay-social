@@ -22,6 +22,8 @@ The guide series (How Overlay works) is in `library/guide`.
 
 ## Countdown clips and cut-downs (December 26 to 30)
 
+**Held (Colin, 2026-12-25): do not book the three cut-downs (`cut-pairing`, `cut-partner-rituals`, `cut-charts-together`).** They show the app's old layout, as do guide parts 11 and 12 (now drafts in Metricool) and `library/2026-12/20-inside-overlay.mp4`. All wait to be re-recorded on the new layout after launch. The countdown clips are fine; Colin is approving the remaining ones one by one, so check Metricool before booking any.
+
 Made 2026-12-13 for the last week before launch. All eight are captions only (15 to 19 seconds, silent), so each needs a sound picked in Metricool. Dates are suggestions (Central); the weekly run books them and moves any that clash. The countdown for December 25 (`15-one-week.mp4`) and December 31 (`18-tomorrow.mp4`) are in `library/2026-12`.
 
 | File | What it is | Date (Central) | Suggested caption |
