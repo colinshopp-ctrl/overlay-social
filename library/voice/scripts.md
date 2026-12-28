@@ -161,3 +161,7 @@ No new voiced Reels this week (01-aspects, 02-composite-moon and 03-houses from 
 09-composite-venus and 10-seventh-house (library, voiced ahead; scripts above). No new voiced Reels.
 
 Also this week, the pre-launch blitz: the eleven voiced lessons in `library/blitz`, one a day from December 14 to 24 (lines in `../blitz/spoken-lines.json`).
+
+## Week of 2026-12-28
+
+17-composite-ascendant and 21-whats-free (library, voiced ahead; scripts above). No new voiced Reels.
